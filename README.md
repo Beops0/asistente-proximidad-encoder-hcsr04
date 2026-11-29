@@ -21,6 +21,14 @@ El sistema implementa un **asistente automotriz de estacionamiento y proximidad 
 
 ---
 
+## Video Demostrativo
+
+[![Video demostrativo en YouTube](Video/Miniatura_YouTube_Autotronica_UPS.png)](https://youtu.be/Z4yfqVkhA24)
+
+Ver video en YouTube: https://youtu.be/Z4yfqVkhA24
+
+---
+
 ## Estructura del Repositorio
 
 ```text
@@ -46,7 +54,7 @@ PROYECTO PUNTOS EXTRAS/
 │   ├── Alexander_Ordoñez_Proyecto_Encoder_HCSR04.docx
 │   └── Alexander_Ordoñez_Proyecto_Encoder_HCSR04.pdf
 ├── Video/
-│   └── .gitkeep
+│   └── Miniatura_YouTube_Autotronica_UPS.png
 ├── .gitignore
 └── README.md
 ```

@@ -21,3 +21,14 @@ desktop.ini
 # Artefactos intermedios de compilación Arduino (conservar el .ino.hex final)
 Arduino/**/build/*
 !Arduino/**/build/*.ino.hex
+
+# Archivos multimedia pesados de video
+Video/ARCHIVOS PARA LA CREACIÓN DEL VIDEO/
+Video/*.mp4
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.zip
+*.srt
