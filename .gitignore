@@ -1,0 +1,23 @@
+# Archivos temporales y respaldos de Proteus 8 Professional
+*.pdsbak
+*.workspace
+Last Loaded *.DBK
+*.DBK
+*.SDF
+*.LYT.bak
+Project Backups/
+
+# Temporales de Microsoft Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Temporales de sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Artefactos intermedios de compilación Arduino (conservar el .ino.hex final)
+Arduino/**/build/*
+!Arduino/**/build/*.ino.hex
